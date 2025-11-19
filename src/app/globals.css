@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "./fonts";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  --bblue: #4D86FF;
+  --ppink: #FF4DED;
+  --ggray: #222733;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  font-family: Inter;
+}
